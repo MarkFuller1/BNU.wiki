@@ -1,5 +1,9 @@
 
-Mark Fuller, Kevin Kulda, Connor Woodahl
+Team: Mark Fuller, Kevin Kulda, Connor Woodahl
+
+BCC is a tool used by students to rate their current teachers, view reviews of future teachers and contact previous students who have had those teachers.
+
+
 
 
 
