@@ -1,3 +1,4 @@
+# BCC Class Connection
 
 Team: Mark Fuller, Kevin Kulda, Connor Woodahl
 
@@ -5,7 +6,7 @@ BCC is a tool used by students to rate their current teachers, view reviews of f
 
 ### Inception
  - [Vision and business case](Inception/VisionandBusinessCase.md)
- - Use case model
+ - [Use case model](Inception/UseCaseModel.md)
  - Supplementary specification
  - GLossary
  - Risk List & Risk Management Plan
