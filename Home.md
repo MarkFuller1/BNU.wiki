@@ -7,13 +7,16 @@ Team: Mark Fuller, Kevin Kulda, Connor Woodahl
 BCC is a tool used by students to rate their current teachers, view reviews of future teachers and contact previous students who have had those teachers.
 
 
-### Inception
- - [Use case model](https://github.com/MarkFuller1/BNU/wiki/UseCaseModel)
- - Supplementary specification
- - Phase plan and softwaredevelopment plan
- - Development Case
- - Sequence Disgrams
- - Operator Thing 
+### Inception: Tuesday 9/24 -- 
+    presentation of iteration 1 
+    -  project - analysis (Summary)
+    -  requirements (list)
+    -  use cases (fully dressed and diagrams)
+    -  operations (list of things program will do)
+    -  domain model (see textbook)
+    -  User Interface sketches (see textbook)
+    -  SSD (see textbook)
+    -  keep zip for iteration 1 on the website --- 7min 
 
 ### Elaboration
 
