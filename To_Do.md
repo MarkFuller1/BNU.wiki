@@ -1,0 +1,11 @@
+Have done by Saturday, September 21st, 2019:
+- Fully dress 3 use cases
+- Casually dress all other use cases
+- SSDs
+- 3 use case diagrams
+- user interface sketches
+- domain model
+- operations
+- requirements list
+- requirements matrix
+- presentation
