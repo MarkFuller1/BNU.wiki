@@ -7,5 +7,5 @@ Have done by Saturday, September 21st, 2019:
 - domain model
 - operations
 - requirements list
-- requirements matrix
+- traceability matrix
 - presentation
