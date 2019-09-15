@@ -1,0 +1,11 @@
+- make an account
+- leave review
+- contact student
+- log-in
+- edit review
+- contact prof
+- delete account
+- upvote/downvote review
+- reply
+- flag comment
+- read review
