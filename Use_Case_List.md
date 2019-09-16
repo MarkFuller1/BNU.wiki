@@ -26,19 +26,19 @@
 
 **Alternative Flows**:
 
-*a. At any time the student closes the application.
+  a. At any time the student closes the application.
 
     1. Interaction ends.
 
-*b. At any time system fails. 
+  b. At any time system fails. 
 
     1. Student will restart application.
 
-*c. While student is on register page, they would like to login with valid credentials(the realized they had an account already)
+  c. While student is on register page, they would like to login with valid credentials(the realized they had an account already)
 
     1. Student clicks `return to login` and logs in with valid username and password.
 
-*d. Username and password from account creation do not work.
+  d. Username and password from account creation do not work.
 
     1. Prompt student to reset password with security question.
 
