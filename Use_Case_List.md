@@ -50,9 +50,6 @@
 
             1.2.1 Student is returned to login page.
 
-**Special Requirements**:
-
-
 ## Leave Review
 ## Contact Student
 - Log-in
