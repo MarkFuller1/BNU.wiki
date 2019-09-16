@@ -1,3 +1,4 @@
+
 [Page 68 is where I took the format from](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf)
 ## Make an Account
 **Scope**: GCC Application
@@ -62,6 +63,7 @@
  - Student User: 
 	 - Wants Username and Password to be recognized.
 	 - Wants review to be saved for others to view 
+	 - Student has valid login credentials
  - **Preconditions**: 
 	 - Student has loaded the program.
 
@@ -106,6 +108,66 @@ d. Username and password do not work.
         1.2.1 Student is returned to login page.
 
 ## Contact Student
+**Scope**: GCC Application
+
+**Level**: User Goal
+
+**Primary Actor**: Student
+
+**Stakeholders and Interests**:
+ - Student User: 
+	 - Wants Username and Password to be recognized.
+	 - Wants review to be saved for others to view 
+	 - Wants contact with other Student to be over message board
+ - **Preconditions**: 
+	 - Student has loaded the program.
+	 - Student has valid login credentials
+
+**Success Guarantee**:
+   - Student is able to message other Student user (two-way anonymity)
+   
+**Main Success Scenario**:
+
+1. Student loads application. 
+
+2. Student logs in.
+
+3. Student selects professor they would like to view reviews of
+
+4. Student is brought to professors review page
+
+5. Student selects, `contact reviewer` button
+
+6. Student creates message
+
+7. Student Sends message
+
+8. Opposing student responds to message
+
+9. Message Notification shows up on login of user
+
+**Alternative Flows**:
+
+a. At any time the student closes the application.
+	
+    1. Interaction ends.
+
+  b. At any time system fails. 
+
+    1. Student will restart application.
+
+c. Student picks wrong professor
+
+    1. Student clicks `back` 
+    2. Selects correct professor from drop-down list
+    
+d. Username and password do not work.
+
+    1. Prompt student to reset password with security question.
+      1.1. Student answers security question correctly
+        1.1.1. Student resets password.
+      1.2. Student does not answer security question correctly
+        1.2.1 Student is returned to login page.
 - Log-in
 - Edit Review
 - Contact Professor
