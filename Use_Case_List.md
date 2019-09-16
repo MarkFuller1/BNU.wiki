@@ -1,4 +1,4 @@
-[Format for Reference](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf)
+[Page 68 is where I took the format from](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf)
 ## Make an Account
 **Scope**: GCC Application
 
