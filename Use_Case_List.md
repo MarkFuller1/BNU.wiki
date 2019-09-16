@@ -6,6 +6,13 @@
 **Primary Actor**: Student
 
 **Stakeholders and Interests**:
+ - Student User: Wants username and password stored and hashed for security.
+
+**Preconditions**: User has loaded the site
+
+**Success Guarantee**:Users data is hashed and saved into database. Immediate access to the application is granted.
+
+**Main Success Scenario**:
 
 
 ## Leave Review
