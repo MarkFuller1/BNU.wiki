@@ -1,9 +1,9 @@
-- make an account
-- leave review
-- contact student
-- log-in
-- edit review
-- contact prof
+## Make an Account
+## Leave Review
+## Contact Student
+- Log-in
+- Edit Review
+- Contact Professor
 - delete account
 - upvote/downvote review
 - reply
