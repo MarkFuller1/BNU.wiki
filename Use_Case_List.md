@@ -1,4 +1,5 @@
 
+
 [Page 68 is where I took the format from](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf)
 ## Make an Account
 **Scope**: GCC Application
@@ -168,11 +169,42 @@ d. Username and password do not work.
         1.1.1. Student resets password.
       1.2. Student does not answer security question correctly
         1.2.1 Student is returned to login page.
-- Log-in
-- Edit Review
-- Contact Professor
-- delete account
-- upvote/downvote review
-- reply
-- flag comment
-- read review
+## Respond to a Message
+#### *Main Success Scenario*
+The user clicks on the message board icon on the main page. Selecting the message they want to respond to, they use the messing capability of the application to respond to the message.
+#### *Alternative Success Scenario*
+
+
+## Edit Review
+#### *Main Success Scenario*
+The user logs in and navigates to their profile where all their reviews are listed. Using the editor, they change the content of their review and save changes.
+
+*Alternative Success Scenario*
+The user logs in and navigates to their review by selecting the professor and finding their review under the professors page. Using the editor, they change the content of their review and save changes.
+
+The user
+## Contact Professor
+#### *Main Success Scenario*
+
+#### *Alternative Success Scenario*
+
+## Delete Account
+#### *Main Success Scenario*
+
+#### *Alternative Success Scenario*
+## Rate Review
+#### *Main Success Scenario*
+
+#### *Alternative Success Scenario*
+## Reply
+#### *Main Success Scenario*
+
+#### *Alternative Success Scenario*
+## Flag Comment
+#### *Main Success Scenario*
+
+#### *Alternative Success Scenario*
+## Read Review
+#### *Main Success Scenario*
+
+#### *Alternative Success Scenario*
