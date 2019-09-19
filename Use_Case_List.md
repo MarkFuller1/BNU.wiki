@@ -1,5 +1,6 @@
 
 
+
 [Page 68 is where I took the format from](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf)
 ## Make an Account
 **Scope**: GCC Application
@@ -185,6 +186,7 @@ The user logs in and navigates to their review by selecting the professor and fi
 The user
 ## Contact Professor
 #### *Main Success Scenario*
+The user logs on with valid credentials. At the users homepage they select which professor they would like to contact from the drop down list.
 
 #### *Alternative Success Scenario*
 
