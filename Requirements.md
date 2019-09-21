@@ -23,3 +23,5 @@ The application must be able to sanitize user input.
 User must be able to navigate bidirectionally in this application.
 
 Users need to be able to delete an account.
+
+Users must be able edit a review.
