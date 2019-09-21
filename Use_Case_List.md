@@ -186,6 +186,7 @@ The user logs in and navigates to their review by selecting the professor and fi
 
 ## Delete Account
 #### *Main Success Scenario*
+While the user is logged in, the user navigates to their user profile settings and select the delete account button. After confirming your selection they are logged out.
 
 #### *Alternative Success Scenario*
 ## Rate Review
