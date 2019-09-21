@@ -1,6 +1,7 @@
 
 
 
+
 [Page 68 is where I took the format from](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf)
 ## Make an Account
 **Scope**: GCC Application
@@ -183,30 +184,32 @@ The user logs in and navigates to their profile where all their reviews are list
 *Alternative Success Scenario*
 The user logs in and navigates to their review by selecting the professor and finding their review under the professors page. Using the editor, they change the content of their review and save changes.
 
-The user
-## Contact Professor
-#### *Main Success Scenario*
-The user logs on with valid credentials. At the users homepage they select which professor they would like to contact from the drop down list.
-
-#### *Alternative Success Scenario*
-
 ## Delete Account
 #### *Main Success Scenario*
 
 #### *Alternative Success Scenario*
 ## Rate Review
 #### *Main Success Scenario*
-
+User logs in with valid credentials. Selects the professor and class to read reviews for. Clicking the up-vote button if the review is accurate will increase the reviews score.
 #### *Alternative Success Scenario*
-## Reply
-#### *Main Success Scenario*
+User logs in with valid credentials. Selects the professor and class to read reviews for. Clicking the down-vote button if the review is inaccurate will decrease the reviews score.
 
-#### *Alternative Success Scenario*
 ## Flag Comment
 #### *Main Success Scenario*
-
+User logs in with valid credentials. Selects the professor and class to read reviews for. If a review is inappropriate or uses vulgar language, the users flags it. 
 #### *Alternative Success Scenario*
+
 ## Read Review
 #### *Main Success Scenario*
+The user will login with valid credentials. Using the navigation page, selects a professor and the desired class to load reviews for. Reviews load in chronological order. 
+#### *Alternative Success Scenario*
+User logs in with valid credentials. Using the navigation page, selects a class and the desired professor to load reviews for. Reviews load in chronological order.
+
+## Log Out
+#### *Main Success Scenario*
+While the user is logged in, the user navigates to their user profile settings and logs out.
 
 #### *Alternative Success Scenario*
+The user is automatically logged out when they close the application. 
+
+
