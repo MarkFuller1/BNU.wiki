@@ -16,11 +16,7 @@ Users must be able to send a message to the author of the review.
 
 The reviewer must be able to respond to a message.
 
-The reviewer must be able to gather karma points.
-
 User must be able to log out.
-
-User must be able to contact professor.
 
 The application must be able to sanitize user input.
 
