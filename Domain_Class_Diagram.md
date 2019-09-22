@@ -1,1 +1,1 @@
-[[https://github.com/MarkFuller1/BNU/blob/master/docs/SSDs/Domain_Class_Diagram.PNG]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Domain_Class_Diagram/Domain_Class_Diagram.PNG]]
