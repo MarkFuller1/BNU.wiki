@@ -1,1 +1,1 @@
-[[https://github.com/MarkFuller1/BNU/blob/master/docs/Domain_Model_Diagram/Domain_Model_Diagram.PNG]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Domain_Model_Diagram/Domain_Class_Diagram.PNG]]
