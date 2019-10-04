@@ -19,6 +19,16 @@ BCC is a tool used by students to rate their current teachers, view reviews of f
     -  keep zip for iteration 1 on the website --- 7min 
 
 ### Elaboration
+    -  Demo of UI
+    -  Design Class diagrams, 3 per team member
+    -  Package Diagram 
+    -  GRASP Justification
+    -  Test Coverage Plan
+    -  Updated Gantt Chart
+    -  Updated Issue Tracking System
+    -  Revised Iteration One
+    -  Suggested Point Redistribution
+    -  Timecard per 
 
 ### Construction
 
