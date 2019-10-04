@@ -7,7 +7,7 @@ Team: Mark Fuller, Kevin Kulda, Connor Woodahl
 BCC is a tool used by students to rate their current teachers, view reviews of future teachers and contact previous students who have had those teachers.
 
 
-### Inception: Tuesday 9/24 -- 
+### Iteration 1: Tuesday 9/24 -- 
     presentation of iteration 1 
     -  project - analysis (Summary)
     -  requirements (list)
@@ -18,7 +18,7 @@ BCC is a tool used by students to rate their current teachers, view reviews of f
     -  SSD (see textbook)
     -  keep zip for iteration 1 on the website --- 7min 
 
-### Elaboration
+### Iteration 2: Tuesday 10/29
     -  Demo of UI
     -  Design Class diagrams, 3 per team member
     -  Package Diagram 
