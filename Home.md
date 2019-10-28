@@ -20,18 +20,18 @@ BCC is a tool used by students to rate their current teachers, view reviews of f
 
 ### Iteration 2: Tuesday 10/29
     -  Demo of UI
-    -  Design Class diagrams, 3 per team member
+    -  Design Class diagrams, 3 per team member (Connor)
     -  Package Diagram 
     -  GRASP Justification
     -  Test Coverage Plan
     -  Updated Gantt Chart
     -  Updated Issue Tracking System
     -  Revised Iteration One
-    -  Suggested Point Redistribution
-    -  Timecard per 
+    -  Suggested Point Redistribution (Connor)
+    -  Timecard per (Connor)
+    -  Powerpoint (Connor)
 
 ### Construction
-
 
 
 
