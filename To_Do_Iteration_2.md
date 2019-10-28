@@ -7,7 +7,7 @@
 3. GRASP `complete`
    - Why system operation operation in a given class
    - Test coverage plan
-4. Updated project plan (gnatt)
+4. Updated project plan (gnatt) `completed`
 5. Linked issue tracking system and git `complete` 
 6. Revised iteration 1.
 7. Point redistribution
