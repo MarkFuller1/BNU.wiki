@@ -2,7 +2,7 @@
 2. Design diagrams
    - Design Class Diagram
    - Sequence/Communication diagram
-   - Package diagram is suitable (probably will not need)
+   - Package diagram is suitable (probably will not need) `complete`
    - 3 per team member
 3. GRASP `complete`
    - Why system operation operation in a given class
