@@ -1,14 +1,14 @@
-1. Initial DEMO of User Interface using Maven.
+<< 1. Initial DEMO of User Interface using Maven.
 2. Design diagrams
    - Design Class Diagram
    - Sequence/Communication diagram
    - Package diagram is suitable (probably will not need)
    - 3 per team member
-3. GRASP 
+<< 3. GRASP 
    - Why system operation operation in a given class
    - Test coverage plan
 4. Updated project plan (gnatt)
-5. Linked issue tracking system and git
+<< 5. Linked issue tracking system and git
 6. Revised iteration 1.
 7. Point redistribution
 8. Timecard report.
