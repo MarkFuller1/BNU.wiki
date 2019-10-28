@@ -1,1 +1,1 @@
-![](docs/Design_Class_Diagram.PNG)
+docs/Design_Class_Diagram.PNG
