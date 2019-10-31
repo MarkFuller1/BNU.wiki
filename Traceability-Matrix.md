@@ -1,1 +1,1 @@
-[[https://github.com/MarkFuller1/BNU/blob/master/docs/Traceability%20Matrix.png]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Traceability_Matrix/Traceability%20Matrix.png]]
