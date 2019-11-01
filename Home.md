@@ -31,8 +31,16 @@ BCC is a tool used by students to rate their current teachers, view reviews of f
     -  Timecard per 
     -  Powerpoint 
 
-### Construction
-
-
-
-
+### Iteration 3: Thursday 12/5
+    -  Complete application with User Interface and user input validation
+    -  tests
+    -  user guide
+    -  live demonstration
+    -  video of all use cases by each member
+    -  results from static code analysis - spot bugs
+    -  results from git analysis 
+    -  time tracking with suggested point redistribution
+    -  7 design patterns highlighted in the code
+    -  code documentation(JavaDoc)
+    -  runnable as a JAR
+    - timecards report
