@@ -43,4 +43,4 @@ BCC is a tool used by students to rate their current teachers, view reviews of f
     -  7 design patterns highlighted in the code
     -  code documentation(JavaDoc)
     -  runnable as a JAR
-    - timecards report
+    -  timecards report
