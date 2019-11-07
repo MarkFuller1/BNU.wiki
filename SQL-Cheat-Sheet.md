@@ -1,24 +1,3 @@
-#Postgres Basics
-
-## Create Connection
-```Java
-Class.forName("org.postgresql.Driver"); 
-c = DriverManager .getConnection("jdbc:postgresql://localhost:5432/testdb",  "postgres", "aspartame");
-```
-
-
-## Create SQL Statement
-
-```Java
-Statement stmt = = c.createStatement();  String sql = "SQL statement"; 
-stmt.executeUpdate(sql);
-stmt.close(); 
-```
-
-## Close Connection
-```Java
-c.close();
-```
 
 # Datatypes
 Text types
@@ -73,15 +52,15 @@ drop database dbname;
 # Table
 Check if not exit and create
 ```sql
-IF OBJECT_ID('tbl_kunde', N'U') is not null
-	drop table tbl_kunde;
+IF OBJECT_ID('teachers', N'U') is not null
+	drop table teachers;
 GO
-create table tbl_kunde (
-  id_kunde int not null primary key,
-  fi_moral_nr int,
+create table teachers (
+  id_teacher int not null primary key,
+  teacher_rating int,
   name varchar(25) not null,
-  vorname varchar not null,
-  wohnort varchar
+  teacher_course varchar not null,
+  teacher_pet varchar
 );
 GO
 ```
@@ -89,11 +68,11 @@ GO
 # Alter Table
 Primary Key
 ```sql
-ALTER TABLE tbl_kunde ADD PRIMARY KEY (id_kunde);
+ALTER TABLE teachers ADD PRIMARY KEY (id_teacher);
 ```
 Foreign Key
 ```sql
-ALTER TABLE tbl_kunde ADD CONSTRAINT FK_fi_moral_nr FOREIGN KEY (fi_moral_nr)
+ALTER TABLE teachers ADD CONSTRAINT FK_fi_moral_nr FOREIGN KEY (fi_moral_nr)
   REFERENCES tkey_moral
   ON UPDATE CASCADE
   ON DELETE SET NULL;
