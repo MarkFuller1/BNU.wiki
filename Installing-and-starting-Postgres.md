@@ -9,7 +9,7 @@
 	  3. Dont bother downloading enything from stackedit
 
 ## Starting the DB
-1. `run pg_ctl -D /path/to/db/folder/ start`
+1. `run pg_ctl -D /path/to/data/not/program/folder/ start`
 	1. google any errors you get
 
 ## Getting it to work
