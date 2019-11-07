@@ -10,7 +10,7 @@ c = DriverManager .getConnection("jdbc:postgresql://localhost:5432/testdb",  "po
 ## Create SQL Statement
 
 ```Java
-Statement stmt = = c.createStatement();  String sql = "SQL statement"; 
+Statement stmt = c.createStatement();  String sql = "SQL statement"; 
 stmt.executeUpdate(sql);
 stmt.close(); 
 ```
