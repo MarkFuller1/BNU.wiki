@@ -3,7 +3,7 @@
 ## Create Connection
 ```Java
 Class.forName("org.postgresql.Driver"); 
-c = DriverManager .getConnection("jdbc:postgresql://localhost:5432/testdb",  "postgres", "aspartame");
+c = DriverManager .getConnection("jdbc:postgresql://localhost:5432/postgres",  "postgres", "aspartame");
 ```
 
 
