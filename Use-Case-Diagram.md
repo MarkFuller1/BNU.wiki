@@ -1,1 +1,1 @@
-[[https://github.com/MarkFuller1/BNU/blob/master/docs/Class%20Diagram.png]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Final_Use_Case_Diagram.png]]
