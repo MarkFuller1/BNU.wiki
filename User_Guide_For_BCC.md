@@ -9,7 +9,7 @@ BCC is an application to read and write reviews about Baylor Computer Science pr
 * Register Account
 When you navigate to the BCC application you will see the login page. If you have login credentials you may enter them to gain access to the application. If you do not have login credentials but want access to the application, you must register an account. To register an account select the "Create Account" button on the login screen. You will then be taken to the registration page.
 
-* * To register for an account with BCC you must enter a username and password where the username will not duplicate another user's username. If you are not allowed to register, this means you chose a username that is already registered with BCC. Select the "Register!" button to submit your credentials for registration.
+** To register for an account with BCC you must enter a username and password where the username will not duplicate another user's username. If you are not allowed to register, this means you chose a username that is already registered with BCC. Select the "Register!" button to submit your credentials for registration.
 
 * Login
 To gain access to the BCC application you must enter your login credentials at the login page. This is the page you will navigate to automatically when opening the BCC application. Enter your username in the username field and your password in the password field, and finally press the login button. If your credentials are correct you will be granted access to the application, otherwise the page will reset the input fields and you may try to enter your credentials again. 
