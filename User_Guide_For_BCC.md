@@ -4,7 +4,7 @@
 ## Kevin Kulda
 ## Connor Woodahl
 
-BCC is an application to read and write reviews about Baylor Computer Science professors. Additionally, users may upvote, downvote, and flag comments, and may message other users. The following functions are necessary to fully utilize the BCC application: register account, login, find class reviews, flag a review, upvote and downvote a review,  write a review, message a user, and delete account. 
+BCC is an application to read and write reviews about Baylor Computer Science professors. Additionally, users may upvote, downvote, and flag comments, and may message other users. The following functions are necessary to fully utilize the BCC application: register account, login, find class reviews, flag a review, upvote and downvote a review,  write a review, message a user, view your reviews, and delete account. 
 
 * Register Account:
 When you navigate to the BCC application you will see the login page. If you have login credentials you may enter them to gain access to the application. If you do not have login credentials but want access to the application, you must register an account. To register an account select the "Create Account" button on the login screen. You will then be taken to the registration page.
@@ -33,8 +33,12 @@ Once viewing reviews for a course-professor selection, you will have the option 
    * The Add Review Page will have input fields to score the professor's helpfulness, teaching ability, and workload, and an input field to write a written review. Enter scores on a 1-5 scale, 1 being the worst, 5 being the best. Once you have satisfactorily entered the scores and review, press the "submit" button to submit the review.
 
 * Message a User:
-Once viewing reviews for a course-professor selection, you will have the option to message the user who wrote a review. To message the user simply select the "message reviewer" button on top of the review. After pressing this button you will be directed to the message board page. Once at this page you may enter a message that will be sent to the reviewer. The left side of this page will display all the users who you have messaged in the past. The right side of the page will display the message chain between a user you select on the left. You may additionally get to the message board at any time by navigating to it form the main page (the page you are directed to after logging in). Once at this main page select the "messages" button in the top right corner of the application.
+Once viewing reviews for a course-professor selection, you will have the option to message the user who wrote a review. To message the user simply select the "message reviewer" button on top of the review. After pressing this button you will be directed to the message board page. Once at this page you may enter a message that will be sent to the reviewer. The left side of this page will display all the users who you have messaged in the past. The right side of the page will display the message chain between a user you select on the left. You may additionally get to the message board at any time by navigating to it form the main page (the page you are directed to after logging in). Once at this main page select the "profile" button in the top right corner of the application. This will direct you to the profile page. Once at your profile page you may select the "messages" button in the top right corner of the application to be taken to the message board.
+
+* See Your Reviews:
+Once at your profile page, which you may navigate to from the main page (the page you are directed to after logging in) you will be able to see all the reviews you have submitted. The reviews you have submitted will be displayed in a scroll pane in the center of the page.
 
 * Delete an Account
+Once at your profile page, which you may navigate to from the main page (the page you are directed to after logging in) you will be able to delete you account if you so choose. To delete your account select the "Delete Account" button in the center left top area of the application. Your credentials will be removed but your reviews will persist for the benefit of future users. 
   
   
