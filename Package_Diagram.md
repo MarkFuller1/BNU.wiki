@@ -1,1 +1,1 @@
-[[https://github.com/MarkFuller1/BNU/blob/master/docs/Package_Diagram/Package_Diagram_2.PNG]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/packageDiagramv2.pdf]]
