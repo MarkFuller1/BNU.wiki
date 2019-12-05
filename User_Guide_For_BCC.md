@@ -15,4 +15,8 @@ When you navigate to the BCC application you will see the login page. If you hav
 To gain access to the BCC application you must enter your login credentials at the login page. This is the page you will navigate to automatically when opening the BCC application. Enter your username in the username field and your password in the password field, and finally press the login button. If your credentials are correct you will be granted access to the application, otherwise the page will reset the input fields and you may try to enter your credentials again. 
 
 * Find Class Reviews
-To find reviews for a class, first navigate to the main page (the page you are directed to when gaining access to the application. Once at this page, select a professor from the drop down professor combo box, or select a course from the drop down course combo box.  
+To find reviews for a class, first navigate to the main page (the page you are directed to when gaining access to the application. Once at this page, select a professor from the drop down professor combo box, or select a course from the drop down course combo box. Once you make a selection you will be navigated to a page that displays courses taught by the professor selected, or professors who teach the course selected. You may have to scroll within the scroll pane if there are multiple items.
+  
+   * Once at the page displaying specific classes by professors, or specific professors who teach a class, you may select to see reviews related to an individual item. To do this just press the "select" button next to the item in the list within the scroll pane. Once you select the course-professor item, you will be taken to the page displaying reviews for the specified course and professor.
+
+   * The page displaying reviews for a professor-course item   
