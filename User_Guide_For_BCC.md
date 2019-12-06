@@ -6,6 +6,9 @@
 
 BCC is an application to read and write reviews about Baylor Computer Science professors. Additionally, users may upvote, downvote, and flag comments, and may message other users. The following functions are necessary to fully utilize the BCC application: register account, login, find class reviews, flag a review, upvote and downvote a review,  write a review, message a user, view your reviews, and delete account. 
 
+* How To Run The Application:
+Navigate to the jar page on this wiki [https://github.com/MarkFuller1/BNU/wiki/jar] and download the application jar. Next, open a terminal/command prompt and navigate to the location of the jar. In the terminal enter the following command to run the jar: >java -jar [jar file name]
+
 * Register Account:
 When you navigate to the BCC application you will see the login page. If you have login credentials you may enter them to gain access to the application. If you do not have login credentials but want access to the application, you must register an account. To register an account select the "Create Account" button on the login screen. You will then be taken to the registration page.
 
