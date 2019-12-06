@@ -1,0 +1,5 @@
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Spot_Bugs_Analysis/running_spotbugs.png]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Spot_Bugs_Analysis/total_bugs.png]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Spot_Bugs_Analysis/location_of_bugs.png]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Spot_Bugs_Analysis/majority_of_bugs.png]]
+[[https://github.com/MarkFuller1/BNU/blob/master/docs/Spot_Bugs_Analysis/swing_bug.png]]
